@@ -1,0 +1,26 @@
+# 编译产物
+main
+main.exe
+main-debug
+*.o
+*.obj
+*.out
+*.exe
+*.gch
+*.pch
+*.dSYM/
+*.ilk
+*.pdb
+
+# Replit / 语言服务器缓存
+.ccls-cache/
+.config
+compile_commands.json
+
+# 编辑器与系统
+.vscode/
+.idea/
+.cache/
+.DS_Store
+Thumbs.db
+desktop.ini
